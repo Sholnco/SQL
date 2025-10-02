@@ -1,0 +1,9 @@
+customer_id,name,loyalty_points,registration_date,age
+101,Shehu Salihu,150,2019-05-15 00:00:00,35
+201,Job Timothy,200,2020-06-20 00:00:00,42
+305,Agnes Pam,300,2018-08-10 00:00:00,29
+405,Esther James,120,2022-01-05 00:00:00,50
+509,Larry Adams,250,2021-10-12 00:00:00,32
+
+total_spent_below_40
+1050.0
